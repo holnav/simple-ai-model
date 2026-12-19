@@ -51,5 +51,5 @@ optimizer = torch.optim.AdamW(model.parameters(), lr=1e-3)
 print("1")
 
 save_path = '/content/drive/MyDrive/Colab Notebooks/CreateLLM_Data/minigpt_v3.pth' # 학습 데이터 불러오기
-model.load_state_dict(torch.load(save_path, map_location=device))
+model.load_state_dict(torch.load(save_path, map_location=device, weights_only=True))
 model.eval()
