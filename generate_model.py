@@ -26,8 +26,8 @@ n_layer = 3
 device = 'cuda' if torch.cuda.is_available() else 'cpu'
 
 class SimpleGPT(nn.Module):
-    def init(self, vocab_size):
-        super().init()
+    def __init__(self, vocab_size):
+        super().__init__()
         self.token_embedding_table = nn.Embedding(vocab_size, n_embd)
         self.position_embedding_table = nn.Embedding(block_size, n_embd)
         encoder_layer = nn.TransformerEncoderLayer(d_model=n_embd, nhead=n_head, dim_feedforward=512, batch_first=True)
