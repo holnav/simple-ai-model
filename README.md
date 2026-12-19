@@ -8,3 +8,7 @@ LLM 작동 원리가 궁금해서 직접 제작해본 다음 토큰 예측 모�
 학습 - train.py  
 질문 - predict.py  
 학습 데이터 저장 - save_data.py
+
+## 라이선스
+
+[MIT](LICENSE)
